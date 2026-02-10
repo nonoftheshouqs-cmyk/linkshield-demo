@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinkShield – Smart Phishing Detection System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<script src="js/script.js"></script>
+<body>
+    <div class="page">
+        <div class="card">
+            <header class="header">
+                <div class="logo-circle">🛡️</div>
+                <div class="title-en">LinkShield</div>
+                <p class="subtitle">Smart Phishing Detection System</p>
+                <p class="title-ar">نظام ذكي لفحص الروابط المشبوهة</p>
+            </header>
+
+            <main>
+                <div class="form-group">
+                    <label for="url">
+                        Enter URL to check  
+                        <span class="small-label">/ أدخلي الرابط للتحقق</span>
+                    </label>
+                    <input
+                        type="url"
+                        id="url"
+                        name="url"
+                        placeholder="https://example.com"
+                    />
+                    <div class="btn-row">
+                        <button type="button">
+                            Check Now
+                        </button>
+                    </div>
+                </div>
+
+                <section class="result-box">
+                    <div class="result-label">Detection Result</div>
+                    <div class="result-status">
+                        <span class="dot dot-neutral"></span>
+                        <span>No URL checked yet</span>
+                    </div>
+                    <p class="result-message">
+                        The result (safe / suspicious) will appear here after analysis.
+                    </p>
+                </section>
+
+                <footer class="footer">
+                    <p>
+                        <strong>Privacy note:</strong> URLs are checked only for demonstration
+                        in the prototype interface. No real data is stored.
+                    </p>
+                    <p class="copyright">
+                        © 2025 LinkShield Team – Graduation Project
+                    </p>
+                </footer>
+            </main>
